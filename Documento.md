@@ -1,0 +1,1 @@
+Aquí está el archivo del documento donde se encuentra la explicación de cada paso, y cada decisión tomada.
