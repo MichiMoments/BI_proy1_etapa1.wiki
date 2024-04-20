@@ -15,7 +15,7 @@ Estos son los entregables de la segunda etapa del proyecto de BI, si necesita ay
 Si desea consultar como se realizó, lea el documento.
 
 * [Aqui se encuentra el documento](https://github.com/MichiMoments/BI_proy1_etapa1/blob/main/Proyecto%201%20etapa2%20BI.pdf)
-* [Aqui se encuentra el video] (https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202410-dl1kygd2nk4nzomo)
-* [Aqui se encuentra el readme] (https://github.com/MichiMoments/BI_proy1_etapa1/blob/main/README.md)
+* [Aqui se encuentra el video](https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202410-dl1kygd2nk4nzomo)
+* [Aqui se encuentra el readme](https://github.com/MichiMoments/BI_proy1_etapa1/blob/main/README.md)
 
 Todo el código y lo necesario para ejecutar el proyecto se encuentra en el repositorio.
